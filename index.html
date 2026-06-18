@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Александр - Видеомонтажёр</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <div class="hero-photo">
+                <img src="саша.jpg" alt="Александр">
+            </div>
+            <div class="hero-text">
+                <h1>Александр — <span>Видеомонтажёр</span></h1>
+                <p>Создающий ролики, которые удерживают внимание с первых секунд и работают на результат.</p>
+                <p>За время работы сотрудничал с лидерами рынка, блогерами, брендами и коммерческими проектами, создавая контент для YouTube, TikTok, Instagram и рекламных кампаний.</p>
+                <p>Мой подход — это не просто монтаж, а создание динамичного визуального продукта, который усиливает идею, вовлекает аудиторию и помогает достигать поставленных целей.</p>
+                <p>Каждый кадр, переход и эффект работают на одну задачу — сделать видео запоминающимся.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мои работы</h2>
+        <p class="section-subtitle">Горизонтальные видео</p>
+
+        <div class="videos-grid">
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="Comp 1_24.mp4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="IMG_0767.MP4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="IMG_1063.MP4" type="video/mp4">
+                </video>
+
+            </div>
+        </div>
+
+        <p class="section-subtitle">Вертикальные видео</p>
+
+        <div class="videos-grid">
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="Comp 1_8.mp4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="IMG_1108.MP4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="Рилс 2026 Linked Comp 01_11_1.mp4" type="video/mp4">
+                </video>
+
+            </div>
+        </div>
+
+        <p class="section-subtitle">Баннеры</p>
+
+        <div class="banners-grid">
+            <div class="banner-card">
+                <video controls preload="metadata">
+                    <source src="IMG_2257.MP4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="banner-card">
+                <video controls preload="metadata">
+                    <source src="IMG_2268.MP4" type="video/mp4">
+                </video>
+
+            </div>
+            <div class="banner-card">
+                <video controls preload="metadata">
+                    <source src="IMG_2292.MP4" type="video/mp4">
+                </video>
+
+            </div>
+        </div>
+
+        <div class="btn-wrapper">
+            <a href="https://t.me/yagodniy" target="_blank" class="btn-order">Заказать монтаж</a>
+        </div>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.section-title, .section-subtitle, .video-card, .banner-card, .btn-wrapper').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
